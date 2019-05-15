@@ -2,7 +2,7 @@
 
 1.  Add a section in `configs/tf_custom_attributes.txt` with the item definition index you want to add custom attributes to.
 2.  Add the attribute name and value.
-3.  Reload the manager using the `tf2custattrman_reload` command.
+3.  Reload the manager using the `tf2custattrman_reload` command and re-equip any weapons that have changed.
 
 ## With Custom Weapons 2 / Custom Weapons 3
 
