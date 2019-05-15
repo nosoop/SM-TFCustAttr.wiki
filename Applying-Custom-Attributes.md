@@ -1,10 +1,17 @@
-## With the basic Custom Attribute Manager
+## Prerequisites
 
-1.  Add a section in `configs/tf_custom_attributes.txt` with the item definition index you want to add custom attributes to.
-2.  Add the attribute name and value.
-3.  Reload the manager using the `tf2custattrman_reload` command and re-equip any weapons that have changed.
+The core plugin, `tf_custom_attributes.smx`, must be installed.  At the moment, the plugin depends on [TF2Attributes](https://github.com/nosoop/tf2attributes).
 
-## With Custom Weapons 2 / Custom Weapons 3
+If you're using it with one of the Custom Weapons plugins, it's assumed it's already installed and configured correctly.
+
+### With the basic Custom Attribute Manager
+
+1.  Install `tf_custom_attributes_manager.smx`.
+2.  Add a section in `configs/tf_custom_attributes.txt` with the item definition index you want to add custom attributes to.
+3.  Add the attribute name and value.
+4.  Reload the manager using the `tf2custattrman_reload` command and re-equip any weapons that have changed.
+
+### With Custom Weapons 2 / Custom Weapons 3
 
 1.  Install `custom_weapons_adapter.smx` (the attribute plugins can be located anywhere).
 2.  In your custom weapon config (`configs/customweaponstf/*`), create a section for the attribute name as with any other attributes.
@@ -13,9 +20,9 @@
     * The adapter only processes attributes starting with `custom-attribute-adapter`.
     * If the second format is used, `${PLUGIN_NAME}` must be the name a loaded plugin for the adapter to process it.  This allows CW2/CW3 to report better diagnostics to ensure the plugin is loaded.
 
-## With Custom Weapons 4
+### With Custom Weapons 4
 
-1.  Install `custom_weapons_adapter.smx` as `custom-attribute-adapter.smx` in `plugins/customweaponstf/`.
+1.  Install `custom_weapons_adapter.smx` as `custom-attribute-adapter.smx` in `plugins/customweaponstf/`.  (Considering CW4 isn't publicly available, I'm not sure how it performs its filename checks.)
 2.  Create `custom-attribute-adapter.cfg` in `plugins/customweaponstf/`.
     * Declare the attribute definitions for the custom attributes here.
 3.  Set only `custom-attribute-adapter` as the plugin name in your weapon config.
