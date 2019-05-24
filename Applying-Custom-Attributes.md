@@ -22,7 +22,7 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 
 ### With Custom Weapons 4
 
-1.  Install `custom_weapons_adapter.smx` as `custom-attribute-adapter.smx` in `plugins/customweaponstf/`.  (Considering CW4 isn't publicly available, I'm not sure how it performs its filename checks.)
-2.  Create `custom-attribute-adapter.cfg` in `plugins/customweaponstf/`.
+1.  Install `custom_weapons_adapter.smx` as `custom-attribute-adapter.smx` in `plugins/customweaponstf/`.  (Considering CW4 isn't publicly available, I'm not sure how it performs its filename checks nor do I want to have to care.)
+2.  Create `custom-attribute-adapter.cfg` in `plugins/customweaponstf/`.  This is a new requirement in CW4.
     * Declare the attribute definitions for the custom attributes here.
-3.  Set only `custom-attribute-adapter` as the plugin name in your weapon config.
+3.  Set only `custom-attribute-adapter` as the plugin name in your weapon config.  Otherwise, the attribute is declared similar to CW2 and CW3.
