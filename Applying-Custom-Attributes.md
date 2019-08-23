@@ -1,6 +1,6 @@
 ## Prerequisites
 
-The core plugin, `tf_custom_attributes.smx`, must be installed.  At the moment, the plugin depends on [TF2Attributes](https://github.com/nosoop/tf2attributes).
+The core plugin, `tf_custom_attributes.smx`, must be installed.  At the moment, the plugin depends on [TF2Attributes](https://github.com/nosoop/tf2attributes).  Either the original version by FlaminSarge or mine is acceptable.
 
 If you're using it with one of the Custom Weapons plugins, it's assumed it's already installed and configured correctly.
 
