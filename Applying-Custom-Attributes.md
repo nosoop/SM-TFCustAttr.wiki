@@ -9,7 +9,7 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 1.  Install `tf_custom_attributes_manager.smx`.
 2.  Add a section in `configs/tf_custom_attributes.txt` with the item definition index you want to add custom attributes to.
 3.  Add the attribute name and value.
-4.  Reload the manager using the `tf2custattrman_reload` command and re-equip any weapons that have changed.
+4.  Reload the manager using the `tf2custattrman_reload` command and re-equip any weapons that have changed (change class and back again).
 
 ### With Custom Weapons 2 / Custom Weapons 3
 
@@ -19,6 +19,7 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 3.  Set the plugin name to either `custom-attribute-adapter` or `custom-attribute-adapter/${PLUGIN_NAME}`.
     * The adapter only processes attributes starting with `custom-attribute-adapter`.
     * If the second format is used, `${PLUGIN_NAME}` must be the name a loaded plugin for the adapter to process it.  This allows CW2/CW3 to report better diagnostics to ensure the plugin is loaded.
+4.  Reload Custom Weapons with `sm_c reload` and equip your weapon.
 
 ### With Custom Weapons 4
 
@@ -26,3 +27,4 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 2.  Create `custom-attribute-adapter.cfg` in `plugins/customweaponstf/`.  This is a new requirement in CW4.
     * Declare the attribute definitions for the custom attributes here.
 3.  Set only `custom-attribute-adapter` as the plugin name in your weapon config.  Otherwise, the attribute is declared similar to CW2 and CW3.
+4.  Reload Custom Weapons with `sm_c reload` and equip your weapon.
