@@ -19,6 +19,7 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 3.  Set the plugin name to either `custom-attribute-adapter` or `custom-attribute-adapter/${PLUGIN_NAME}`.
     * The adapter only processes attributes starting with `custom-attribute-adapter`.
     * If the second format is used, `${PLUGIN_NAME}` must be the name a loaded plugin for the adapter to process it.  This allows CW2/CW3 to report better diagnostics to ensure the plugin is loaded.
+    * Note that CW2/CW3 truncates attribute and plugin names to 63 characters (excluding null terminator).
 4.  Reload Custom Weapons with `sm_c reload` and equip your weapon.
 
 ### With Custom Weapons 4
