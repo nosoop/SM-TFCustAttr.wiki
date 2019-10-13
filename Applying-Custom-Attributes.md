@@ -1,6 +1,8 @@
+After installing (or creating) some custom attribute plugins, you'll probably want to get them applied to a weapon.  Here's how that works.
+
 ## Prerequisites
 
-The core plugin, `tf_custom_attributes.smx`, must be installed.  At the moment, the plugin depends on [TF2Attributes](https://github.com/nosoop/tf2attributes).  Either the original version by FlaminSarge or mine is acceptable.
+The core plugin, `tf_custom_attributes.smx`, must be installed.  At the moment, the plugin depends on TF2Attributes.  [The original version by FlaminSarge](https://github.com/FlaminSarge/tf2attributes) is acceptable.
 
 If you're using it with one of the Custom Weapons plugins, it's assumed it's already installed and configured correctly.
 
@@ -16,10 +18,12 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 1.  Install `custom_weapons_adapter.smx` (the attribute plugins can be located anywhere).
 2.  In your custom weapon config (`configs/customweaponstf/*`), create a section for the attribute name as with any other attributes.
     * You can place it under `attributes` or `cw3_attributes`; the adapter responds to both.  That said, there may be a few quirks with CW3 due to the forward using weapon slots instead of passing the weapon entity directly.
-3.  Set the plugin name to either `custom-attribute-adapter` or `custom-attribute-adapter/${PLUGIN_NAME}`.
+3.  Set the `plugin` value in your newly created attribute subsection to either start with `custom-attribute-adapter` or `custom-attribute-adapter/${PLUGIN_NAME}`.
     * The adapter only processes attributes starting with `custom-attribute-adapter`.
-    * If the second format is used, `${PLUGIN_NAME}` must be the name a loaded plugin for the adapter to process it.  This allows CW2/CW3 to report better diagnostics to ensure the plugin is loaded.
-    * Note that CW2/CW3 truncates attribute and plugin names to 63 characters (excluding null terminator).
+    * If the second format is used, `${PLUGIN_NAME}` must be the base name (no folders, no extension) of a loaded plugin for the adapter to process it.
+        * This allows CW2/CW3 to report better diagnostics to ensure the attribute plugin is installed correctly, as custom attributes don't do any sort of self-registration.
+        * Unlike CW-based attributes, this does *not* allow different custom attribute plugins to use the same attribute name; attribute names that are equal will point to the same value.
+    * Note that CW2/CW3 truncates attribute and plugin names to 63 characters (excluding null terminator).  Attribute values are truncated to 319.
 4.  Reload Custom Weapons with `sm_c reload` and equip your weapon.
 
 ### With Custom Weapons 4
