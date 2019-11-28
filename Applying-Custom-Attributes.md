@@ -4,6 +4,8 @@ After installing (or creating) some custom attribute plugins, you'll probably wa
 
 The core plugin, `tf_custom_attributes.smx`, must be installed.  That is available from [this project's releases page][release].  The release page also includes the plugin specified in step 1 in all of the following sections.
 
+It's recommended that you do not put any files mentioned under `cw3/` or `customweaponstf/` unless otherwise specified.  These plugins are their own framework and do not follow any of the Custom Weapons' plugin conventions.
+
 At the moment, the plugin depends on TF2Attributes.  [The original version by FlaminSarge](https://github.com/FlaminSarge/tf2attributes) is acceptable, though [my fork](https://github.com/nosoop/tf2attributes) provides additional features that custom attribute plugins may depend on.
 
 If you're using it with one of the Custom Weapons plugins, it's assumed it's already installed and configured correctly.
