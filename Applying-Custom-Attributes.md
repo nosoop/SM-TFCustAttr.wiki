@@ -39,3 +39,14 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 4.  Reload Custom Weapons with `sm_c reload` and equip your weapon.
 
 [release]: https://github.com/nosoop/SM-TFCustAttr/releases
+
+
+## Troubleshooting
+
+> I can't find the compiled `.smx` files, only `.sp`.
+
+In most cases, I provide precompiled plugins [in the releases section](https://github.com/nosoop/SM-TFCustAttr/releases).  For other repositories, the link to that section is right above the file listing on the main repository view.
+
+> An error "Could not find required attribute plugin ${filename}" shows up in console.
+
+The weapon config requests a plugin `${filename}` that isn't loaded in.  Assuming you definitely have that plugin installed, check `sm plugins list` and unload / load the plugin to see what error is causing it to not load.
