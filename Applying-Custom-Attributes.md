@@ -47,6 +47,10 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 
 In most cases, I provide precompiled plugins [in the releases section](https://github.com/nosoop/SM-TFCustAttr/releases).  For other repositories, the link to that section is right above the file listing on the main repository view.
 
-> An error "Could not find required attribute plugin ${filename}" shows up in console.
+> An error "Could not find required attribute plugin ${filename}" shows up in console when I try to equip a weapon with one of these attributes.
 
 The weapon config requests a plugin `${filename}` that isn't loaded in.  Assuming you definitely have that plugin installed, check `sm plugins list` and unload / load the plugin to see what error is causing it to not load.
+
+> An error "Exception reported: Invalid Handle 0" is reported when trying to load a plugin on Windows.  Topmost entry in the stack trace is `DHookEnableDetour`.
+
+Due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.
