@@ -1,4 +1,4 @@
-If you're already familiar with writing SourceMod plugins, this is just another set of natives to easily pull custom information from an attribute-holding entity (weapon, mainly) in a unified way.
+If you're already familiar with writing SourceMod plugins, this is just another set of natives to easily pull custom information from an attribute-holding entity (weapon, mainly) in a unified way.  The following bit is emphasized:
 
 > Treat attributes as you would a non-static entity property.
 
