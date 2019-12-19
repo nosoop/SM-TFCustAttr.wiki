@@ -22,4 +22,4 @@ So, here's a few habits that need to be changed:
 
 Note that these are assumed to be habits from Custom Weapons.  There may be certain situations where you can safely ignore these suggestions, but you should keep the numbered rules in mind.
 
-If you're working with Custom Weapons, it's ideal to have it installed, then follow the instructions on [applying Custom Attributes](Applying-Custom-Attributes).
+If you're writing attributes that are intended for use with Custom Weapons, it's ideal to have it installed, then follow the instructions on [applying Custom Attributes](Applying-Custom-Attributes).
