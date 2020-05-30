@@ -23,6 +23,8 @@ The attribute manager applies custom attributes from a section of a KeyValues co
 
 All versions of Custom Weapons is supported through an 'adapter' plugin, which acts as a CW2/3 attribute plugin whose only purpose is to forward the attribute applied event from Custom Weapons to an "add attribute" native call on Custom Attributes's side.
 
+For Custom Weapons 3, both `cw2attributes.smx` and `cw3-attributes.smx` should be installed.
+
 1.  Install `custom_weapons_adapter.smx` (the attribute plugins can be located anywhere).
 2.  In your custom weapon config (`configs/customweaponstf/*`), create a section for the attribute name as with any other attributes.
     * You can place it under `attributes` or `cw3_attributes`; the adapter responds to both.  That said, there may be a few quirks with CW3 due to the forward using weapon slots instead of passing the weapon entity directly.
