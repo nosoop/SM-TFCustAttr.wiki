@@ -19,6 +19,16 @@ The attribute manager applies custom attributes from a section of a KeyValues co
 
 [custattr.cfg]: https://github.com/nosoop/SM-TFCustAttr/blob/master/configs/tf_custom_attributes.txt
 
+### With the Custom Attribute Debugger
+
+The custom attribute debugger is a utility that allows administrative users to apply attributes to their current weapon and to see all attributes present on their player.  It's intended for quick development purposes.
+
+1.  Install `tf_custom_attributes_debugger.smx` from [this project's releases page][release].
+    - You may also want to install [tf2wearables][] to see attributes on non-weapon equipment.
+2.  While in-game, use the command `sm_custattr_add [attribute] [value]` to apply the given attribute name and value to your currently equipped weapon.  You can use the command `sm_custattr_show` to get a list of attributes on yourself and your equipment.
+
+[tf2wearables]: https://github.com/nosoop/sourcemod-tf2wearables
+
 ### With Custom Weapons 2 / Custom Weapons 3
 
 All versions of Custom Weapons is supported through an 'adapter' plugin, which acts as a CW2/3 attribute plugin whose only purpose is to forward the attribute applied event from Custom Weapons to an "add attribute" native call on Custom Attributes's side.
