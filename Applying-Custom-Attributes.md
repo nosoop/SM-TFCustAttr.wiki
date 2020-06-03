@@ -13,9 +13,11 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 The attribute manager applies custom attributes from a section of a KeyValues configuration file based on item definition index.  It's mostly intended as a demonstration of the API for other future equipment-managing plugins.
 
 1.  Install `tf_custom_attributes_manager.smx` from [this project's releases page][release].
-2.  Add a section in `configs/tf_custom_attributes.txt` with the item definition index you want to add custom attributes to.
+2.  Add a section in `configs/tf_custom_attributes.txt` with the item definition index you want to add custom attributes to.  An example copy of the configuration is available [in the repo, linked here][custattr.cfg].
 3.  Add the attribute name and value.
 4.  Reload the manager using the `tf2custattrman_reload` command and re-equip any weapons that have changed (change class and back again).
+
+[custattr.cfg]: https://github.com/nosoop/SM-TFCustAttr/blob/master/configs/tf_custom_attributes.txt
 
 ### With Custom Weapons 2 / Custom Weapons 3
 
