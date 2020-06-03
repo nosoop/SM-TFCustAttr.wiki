@@ -6,6 +6,24 @@ The API provides just the minimum functions to make pulling these custom "proper
 
 For rapid iteration, install the `tf_custom_attributes_debugger` plugin, then use the `sm_custattr_add` command to dynamically add / update attributes.
 
+## Quick start
+
+Here's a short example of the attribute-checking API:
+
+```sourcepawn
+// client is assumed to be in-game
+int weapon = GetPlayerWeaponSlot(client, 0);
+if (IsValidWeapon(weapon) && TF2CustAttr_GetInt(weapon, "test attribute") != 0) {
+    // weapon has "test attribute" assigned with a non-zero value.
+}
+```
+
+That's all.  The core plugin will return the integer value of the `test attribute` entry in an entity's key/value storage.  It will carry over if someone else picks up a dropped instance of the item.
+
+There is no strict form of namespacing &mdash; multiple plugins that refer to the name `test attribute` will get the same value.  You'll need to make your identifier sufficiently unique enough if you're running multiple plugins.
+
+At the moment (in core 0.3.2), calls to the attribute system are still relatively expensive; the best practice is to ensure you have sufficient preconditions before checking the attribute.
+
 ## For developers used to how Custom Weapons works
 
 The Custom Attributes system is a different paradigm compared to the attribute system [Custom Weapons][] provides.  The core Custom Attributes plugin stores information on which weapon has what attributes.  Written correctly, a plugin using Custom Attributes:
@@ -22,6 +40,6 @@ So, here's a few habits that need to be changed:
 
 Note that these are assumed to be habits / conventions picked up from Custom Weapons.  There may be certain situations where you know that you can safely ignore these guidelines, but you should keep the numbered rules in mind.
 
-If you're writing attributes that are intended for use with Custom Weapons, it's ideal to have it installed, then follow the instructions on [applying Custom Attributes](Applying-Custom-Attributes).
+If you're writing attributes that are intended for use with Custom Weapons, it's ideal to have CW installed, then follow the instructions on [applying Custom Attributes](Applying-Custom-Attributes).
 
 [Custom Weapons]: https://forums.alliedmods.net/showthread.php?t=285258
