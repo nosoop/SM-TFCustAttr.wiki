@@ -14,7 +14,7 @@ Here's a short example of the attribute-checking API:
 // client is assumed to be in-game
 int weapon = GetPlayerWeaponSlot(client, 0);
 if (IsValidWeapon(weapon) && TF2CustAttr_GetInt(weapon, "test attribute") != 0) {
-    // weapon has "test attribute" assigned with a non-zero value.
+    // user's primary weapon has "test attribute" assigned with a non-zero value.
 }
 ```
 
