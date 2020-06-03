@@ -1,4 +1,4 @@
-After installing (or creating) some custom attribute plugins, you'll probably want to get them applied to a weapon.  Here's how that works.
+After installing (or creating) some custom attribute plugins, you'll probably want to get them applied to a weapon.  There are a number of options available.
 
 ## Prerequisites
 
@@ -10,7 +10,7 @@ If you're using it with one of the Custom Weapons plugins, it's assumed it's alr
 
 ### With the basic Custom Attribute Manager
 
-The attribute manager applies custom attributes from a section of a KeyValues configuration file based on item definition.  It's mostly intended as a demonstration of the API for other future equipment-managing plugins.
+The attribute manager applies custom attributes from a section of a KeyValues configuration file based on item definition index.  It's mostly intended as a demonstration of the API for other future equipment-managing plugins.
 
 1.  Install `tf_custom_attributes_manager.smx` from [this project's releases page][release].
 2.  Add a section in `configs/tf_custom_attributes.txt` with the item definition index you want to add custom attributes to.
