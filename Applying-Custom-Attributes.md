@@ -82,4 +82,4 @@ The weapon config requests a plugin `${filename}` that isn't loaded in.  Assumin
 
 > An error "Exception reported: Invalid Handle 0" is reported when trying to load a plugin on Windows.  Topmost entry in the stack trace is `DHookEnableDetour`.
 
-Due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.
+Due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function without masking out the first six bytes.  ~~Remove other plugins that hook the same function for now.~~  File an issue with the specific attributes and detour causing issues.  If it's conflicting with a plugin by another author, you will also need to contact them to mask out the same bytes.
