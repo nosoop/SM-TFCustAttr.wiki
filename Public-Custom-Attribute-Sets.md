@@ -4,3 +4,5 @@ If you've created your own attribute packs that work with this system, please fi
 
 * [nosoop/SM-TFCustomAttributeStarterPack](https://github.com/nosoop/SM-TFCustomAttributeStarterPack) is a showcase set of attributes.  
 * [nosoop/SM-TFCustomWeaponAttributes](https://github.com/nosoop/SM-TFCustomWeaponAttributes) is an older set of attributes with a few ports to the new framework.
+
+- [JustLeALex14/Alex-Custom-Attribute](https://github.com/JustLeALex14/Alex-Custom-Attribute)
