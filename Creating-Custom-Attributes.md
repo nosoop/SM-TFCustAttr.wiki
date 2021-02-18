@@ -26,7 +26,7 @@ At the moment (in core 0.3.2), calls to the attribute system are still relativel
 
 ## For developers used to how Custom Weapons works
 
-The Custom Attributes system is a different paradigm compared to the attribute system [Custom Weapons][] provides.  The core Custom Attributes plugin stores information on which weapon has what attributes.  Written correctly, a plugin using Custom Attributes:
+The Custom Attributes system is a different paradigm compared to the attribute system [Custom Weapons][] provides.  The core Custom Attributes plugin holds all the weapon state, not the attribute plugins themselves.  Written correctly, a plugin using Custom Attributes:
 
 1.  Can be directly reloaded, with instant feedback on plugin changes.  No need to reequip a weapon or touch the resupply cabinet.
 2.  Works correctly with dropped / picked-up weapons with no lingering effects.
@@ -40,6 +40,6 @@ So, here's a few habits that need to be changed:
 
 Note that these are assumed to be habits / conventions picked up from Custom Weapons.  There may be certain situations where you know that you can safely ignore these guidelines, but you should keep the numbered rules in mind.
 
-If you're writing attributes that are intended for use with Custom Weapons, it's ideal to have CW installed, then follow the instructions on [applying Custom Attributes](Applying-Custom-Attributes).
+If you're writing attributes that are intended for use with Custom Weapons, it's ideal to have CW installed, then follow the instructions on [applying Custom Attributes](Applying-Custom-Attributes).  CW may behave in ways that your plugin doesn't expect in certain circumstances.
 
 [Custom Weapons]: https://forums.alliedmods.net/showthread.php?t=285258
