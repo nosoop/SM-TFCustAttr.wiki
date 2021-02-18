@@ -13,7 +13,7 @@ Here's a short example of the attribute-checking API:
 ```sourcepawn
 // client is assumed to be in-game
 int weapon = GetPlayerWeaponSlot(client, 0);
-if (IsValidWeapon(weapon) && TF2CustAttr_GetInt(weapon, "test attribute") != 0) {
+if (IsValidEntity(weapon) && TF2CustAttr_GetInt(weapon, "test attribute") != 0) {
     // user's primary weapon has "test attribute" assigned with a non-zero value.
 }
 ```
