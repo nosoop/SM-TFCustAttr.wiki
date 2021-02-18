@@ -2,7 +2,6 @@ Listed below are custom attribute sets written for the TF2 Custom Attribute fram
 
 If you've created your own attribute packs that work with this system, please file an issue or [contact me on AlliedModders](https://forums.alliedmods.net/member.php?u=252787) &mdash; I'd love to have more authors in this space.
 
-* [nosoop/SM-TFCustomAttributeStarterPack](https://github.com/nosoop/SM-TFCustomAttributeStarterPack) is a showcase set of attributes.  
-* [nosoop/SM-TFCustomWeaponAttributes](https://github.com/nosoop/SM-TFCustomWeaponAttributes) is an older set of attributes with a few ports to the new framework.
-
+- [nosoop/SM-TFCustomAttributeStarterPack](https://github.com/nosoop/SM-TFCustomAttributeStarterPack) is a showcase set of attributes.  
+- [nosoop/SM-TFCustomWeaponAttributes](https://github.com/nosoop/SM-TFCustomWeaponAttributes) is an older set of attributes with a few ports to the new framework.
 - [JustLeALex14/Alex-Custom-Attribute](https://github.com/JustLeALex14/Alex-Custom-Attribute)
