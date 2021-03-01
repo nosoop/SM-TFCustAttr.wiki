@@ -39,7 +39,7 @@ It's recommended that you do not put any Custom Attribute files (whether core or
 
 1.  Install `custom_weapons_adapter.smx` from [this project's releases page][release] (the attribute plugins can be located anywhere).
 2.  In your custom weapon config (`configs/customweaponstf/*`), create a section for the attribute name as with any other attributes.
-    * You can place it under `attributes` or `cw3_attributes`; the adapter responds to both.  That said, there may be a few quirks with CW3 due to the forward using weapon slots instead of passing the weapon entity directly.
+    * You can place it under `attributes` or `cw3_attributes`; the adapter responds to both.  That said, there may be a few quirks specifically with CW3 due to the forward using weapon slots instead of passing the weapon entity directly &mdash; the adapter will warn you of such instances in the server console.
 3.  Set the `plugin` value in your newly created attribute subsection to either start with `custom-attribute-adapter` or `custom-attribute-adapter/${PLUGIN_NAME}`.
     * The adapter only processes attributes starting with `custom-attribute-adapter`.
     * If the second format is used, `${PLUGIN_NAME}` must be the base name (no folders, no extension) of a loaded plugin for the adapter to process it.
