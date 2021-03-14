@@ -62,9 +62,15 @@ As with CW2/3, do not install attribute plugins under `cw3/` or `customweaponstf
 
 [release]: https://github.com/nosoop/SM-TFCustAttr/releases
 
+### With Custom Weapons X
+
+Custom Weapons X has first-class support for the Custom Attributes framework.  Probably because I wrote both, but whatever.
+
+Add your Custom Attributes under an item's `attributes_custom` subsection in the same format as the Custom Attribute Manager; keys and values correspond to attribute names and values respectively.
+
 ### With Freak Fortress 2
 
-[NoloZero01 has created an adapter that integrates custom attributes with Freak Fortress.][ff2]  Check out the linked thread for setup instructions.
+[NoloZero01 has created an adapter that integrates custom attributes with Freak Fortress.][ff2]  Check out the linked thread for the latest setup instructions.
 
 The integration provides a new `customattributes` section for boss weapons to use.
 
