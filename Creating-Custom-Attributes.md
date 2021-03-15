@@ -22,7 +22,9 @@ That's all.  The core plugin will return the integer value of the `test attribut
 
 There is no strict form of namespacing &mdash; multiple plugins that refer to the name `test attribute` will get the same value.  You'll need to make your identifier sufficiently unique enough if you're running multiple plugins.
 
-At the moment (in core 0.3.2), calls to the attribute system are still relatively expensive; the best practice is to ensure you have sufficient preconditions before checking the attribute.
+At the moment (in core 0.3.2), calls to the attribute system are still relatively expensive; the best practice is to ensure you have sufficient preconditions before checking the attribute, and fail fast.
+
+There is no particular path convention for attribute plugins; they can go anywhere within the `plugins/` directory or any nested subdirectories, so it's up to you to organize them.
 
 ## For developers used to how Custom Weapons works
 
