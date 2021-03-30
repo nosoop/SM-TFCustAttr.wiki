@@ -1,6 +1,6 @@
 Listed below are custom attribute sets written for the TF2 Custom Attribute framework.
 
-If you've created your own attribute packs that work with this system, please create a new [discussion in this repository's Show and Tell section](https://github.com/nosoop/SM-TFCustAttr/discussions/categories/show-and-tell) &mdash; I'd love to have more authors in this space.
+If you've created your own attribute packs that work with this system, please create a new [discussion in this repository's "Created attributes" section](https://github.com/nosoop/SM-TFCustAttr/discussions/categories/created-attributes) &mdash; I'd love to have more authors in this space.
 
 - [nosoop/SM-TFCustomAttributeStarterPack](https://github.com/nosoop/SM-TFCustomAttributeStarterPack) is a showcase set of attributes.  
 - [nosoop/SM-TFCustomWeaponAttributes](https://github.com/nosoop/SM-TFCustomWeaponAttributes) is an older set of attributes with a few ports to the new framework.
