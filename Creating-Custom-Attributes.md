@@ -26,7 +26,7 @@ At the moment (in core 0.3.2), calls to the attribute system are still relativel
 
 There is no particular path convention for attribute plugins; they can go anywhere within the `plugins/` directory or any nested subdirectories, so it's up to you to organize them.
 
-If you need to make changes to an attribute you're working on, all you need to do is reload the plugin &mdash; changes will take effect immediately (as long as you're not maintaining state like you shouldn't be).
+If you need to make changes to an attribute you're working on, all you need to do is reload your plugin &mdash; changes will take effect immediately (as long as you're not maintaining state like you shouldn't be).
 
 ## For developers used to how Custom Weapons works
 
