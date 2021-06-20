@@ -9,3 +9,4 @@ If you've created your own attribute packs that work with this system, please cr
 - [Zabaniya001/TF2CA-weaponmodel_override](https://github.com/Zabaniya001/TF2CA-weaponmodel_override)
 - [Zabaniya001/att_firering](https://github.com/Zabaniya001/att_firering)
 - [Zabaniya001/att_fireballs](https://github.com/Zabaniya001/att_fireballs)
+- [JessicaTheGunLady/SM-TF2-ProjectileDrop](https://github.com/JessicaTheGunLady/SM-TF2-ProjectileDrop)
